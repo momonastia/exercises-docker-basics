@@ -1,0 +1,9 @@
+https://devops-frontend-9w1f.onrender.com
+
+I deployed the React frontend application from exercise 1.12 to Render using Docker.
+
+I connected my GitHub repository, created a Web Service with Docker as the runtime environment, and set the root directory to 1_12.
+
+I selected the free instance type and configured port 5001. Render automatically built the Docker image using the existing Dockerfile and deployed the container.
+
+The deployment was successful, and the application is available through a public HTTPS URL.
